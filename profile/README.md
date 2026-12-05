@@ -10,15 +10,17 @@
 ---
 
 ### 🛠️ Wer wir sind & was wir tun
-**DocBig's Lab** ist das offizielle Zuhause für unsere Hardware-Experimente, Code-Basteleien und Smart-Home-Projekte. 
+**DocBig's Lab** ist das offizielle Zuhause für unsere Hardware-Experimente, Code-Basteleien und Smart-Home-Projekte.
 
-Wir haben es uns zur Aufgabe gemacht, Technik, die eigentlich "stumm" oder isoliert ist, zum Sprechen zu bringen – am liebsten via **MQTT** direkt hinein ins **Smart Home** (bevorzugt **Home Assistant**).
+Wir haben es uns zur Aufgabe gemacht, Technik, die eigentlich "stumm" oder isoliert ist, zum Sprechen zu bringen – am liebsten via **MQTT** oder **ESPHome** direkt hinein ins **Smart Home** (bevorzugt **Home Assistant**). Und was andere wegwerfen, bekommt bei uns ein zweites Leben.
 
 Kurz gesagt: Wir bauen die Brücken zwischen Lötkolben, Mikrocontrollern und deinem Dashboard!
 
+* **🏷️ E-Paper aus Preisschildern:** Ausgediente Supermarkt-Etiketten von SES-imagotag und Solum werden zu [Wetterstationen](https://github.com/DocBigs-Lab/SES-imagotag-E-Paper-Weather) und Home-Assistant-Displays. Die Treiber dafür haben wir selbst geschrieben, für Arduino und ESPHome ([SES-imagotag](https://github.com/DocBigs-Lab/ses-imagotag-bwr-epaper), [Solum](https://github.com/DocBigs-Lab/solum-epaper)).
+* **📸 Optische Display-Leser:** Wenn das Gerät kein API hat, klemmen wir halt eine ESP-Kamera davor und lesen das [Display](https://github.com/DocBigs-Lab/ESP32-Display-Reader) damit aus. Bei der [Wärmepumpe](https://github.com/DocBigs-Lab/HP-Remote) drücken wir sogar die Tasten gleich mit.
+* **⚡ Strom & Energie:** [Stromzähler](https://github.com/DocBigs-Lab/SML-Meter-Gateway) per IR-Lesekopf auslesen, Energieflüsse in Echtzeit auf kleinen Displays (CYD) überwachen und als [Wasserfall](https://github.com/DocBigs-Lab/Energy-Waterfall-Card) in Home Assistant zeigen.
 * **📺 HDMI-CEC-Gateways:** Weil Fernseher gefälligst das tun sollten, was Home Assistant ihnen sagt.
-* **📸 Optische Display-Leser:** Wenn das Gerät kein API hat, klemmen wir halt eine ESP-Kamera davor und lesen das Display damit aus. 
-* **☀️ Solar-Dashboards:** Energieflüsse in Echtzeit auf schicken kleinen Displays (CYD) überwachen.
+* **🔋 Batteriebetrieb mit Ansage:** Briefkasten- und Paketbox-Melder im Deep Sleep. Den Verbrauch messen wir mit dem [PPK2-Langzeitlogger](https://github.com/DocBigs-Lab/ppk2-longterm-logger) nach, damit „hält ewig“ auch wirklich stimmt.
 
 ---
 

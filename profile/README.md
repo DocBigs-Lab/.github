@@ -41,7 +41,7 @@ Kurz gesagt: Wir bauen die Brücken zwischen Lötkolben, Mikrocontrollern und de
 
 ### 📊 Das Labor
 
-Hier laufen die Fäden zusammen. So aktiv sind die Projekte im Lab aktuell:
+Hier laufen die Fäden zusammen. Mehr zu allen Projekten gibt es auf unserer Webseite:
 
 <p align="center">
   <a href="https://docbigs-lab.de/">docbigs-lab.de</a>

@@ -20,7 +20,7 @@ Kurz gesagt: Wir bauen die Brücken zwischen Lötkolben, Mikrocontrollern und de
 * **📸 Optische Display-Leser:** Wenn das Gerät kein API hat, klemmen wir halt eine ESP-Kamera davor und lesen das [Display](https://github.com/DocBigs-Lab/ESP32-Display-Reader) damit aus. Bei der [Wärmepumpe](https://github.com/DocBigs-Lab/HP-Remote) drücken wir sogar die Tasten gleich mit.
 * **⚡ Strom & Energie:** [Stromzähler](https://github.com/DocBigs-Lab/SML-Meter-Gateway) per IR-Lesekopf auslesen, Energieflüsse in Echtzeit auf kleinen Displays (CYD) überwachen und als [Wasserfall](https://github.com/DocBigs-Lab/Energy-Waterfall-Card) in Home Assistant zeigen.
 * **📺 HDMI-CEC-Gateways:** Weil Fernseher gefälligst das tun sollten, was Home Assistant ihnen sagt.
-* **🔋 Batteriebetrieb mit Ansage:** Briefkasten- und Paketbox-Melder im Deep Sleep. Den Verbrauch messen wir mit dem [PPK2-Langzeitlogger](https://github.com/DocBigs-Lab/ppk2-longterm-logger) nach, damit „hält ewig“ auch wirklich stimmt.
+* **🔋 Batteriebetrieb mit Ansage:** Briefkasten- und Paketbox-Melder und eine Wetterstation im Deep Sleep. Den Verbrauch messen wir mit dem [PPK2-Langzeitlogger](https://github.com/DocBigs-Lab/ppk2-longterm-logger) nach, damit „hält ewig“ auch wirklich stimmt.
 
 ---
 
